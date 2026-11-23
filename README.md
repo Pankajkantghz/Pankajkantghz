@@ -15,6 +15,10 @@ I work across the stack, from crafting responsive interfaces to designing reliab
 - 📚 Exploring scalable backend systems and system design
 - 💡 Turning ideas into practical software
 
+### Currently Reading
+- 📖 *Software Architecture Patterns* — Mark Richards
+- 📖 *Pro Git* — Scott Chacon & Ben Straub
+
 ### Tech Stack
 `JavaScript` `TypeScript` `React` `Next.js` `Node.js` `Express` `PostgreSQL` `MongoDB` `Redis` `Docker` `AWS`
 
@@ -24,4 +28,3 @@ I work across the stack, from crafting responsive interfaces to designing reliab
 - LeetCode: [pankaj_c](https://leetcode.com/pankaj_c)
 - Codeforces: [pankaj_c](https://codeforces.com/profile/pankaj_c)
 - Email: [pankaj.py96810@gmail.com](mailto:pankaj.py96810@gmail.com)
-
