@@ -9,7 +9,7 @@ Full-Stack Developer building fast web apps, real-time experiences, and reliable
 - **Frontend:** React, Next.js, Redux, TypeScript, and Tailwind CSS
 - **Backend & Streaming:** REST APIs, WebSockets, SSE streaming, Node.js, Bun, and Express
 - **Data & Cloud:** PostgreSQL, MongoDB, Redis, Supabase, Prisma, Docker, and AWS
-- **Problem Solving:** 1,214+ DSA problems solved across competitive programming platforms
+- **Problem Solving:** 1,200+ DSA problems solved across competitive programming platforms
 
 ---
 
